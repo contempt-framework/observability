@@ -1,0 +1,7 @@
+{
+    "$schema": "https://contempt.lemric.com/schemas/package-1.0.json",
+    "schemaVersion": "1.0",
+    "capabilities": [
+        "observability.contracts"
+    ]
+}
